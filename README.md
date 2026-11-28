@@ -1,22 +1,52 @@
-# MrPhone
+MrPhone
 
-**MrPhone is an interactive device recommendation website that helps users find phones, tablets, and laptops within their budget and priorities.** Choose a device from a 3D showroom, select a price range and preferences, then view ranked recommendations with key specifications.
+### Find the right device for your budget.
 
-## Features
+MrPhone is an interactive device discovery website that helps people compare phones, tablets, and laptops based on price and personal priorities. Choose a device in the 3D showroom, set a budget, select what matters most, and get a ranked list of recommendations with key specifications.
 
-- Interactive 3D device selection built with Three.js
-- Budget-based filtering for phones, tablets, and laptops
-- Preference-aware recommendations for storage, battery life, performance, display, and portability
-- Product cards with prices and key specifications
+## The experience
+
+- **Interactive 3D showroom** — Explore and select a phone, tablet, or laptop in a Three.js scene.
+- **Personalized requirements** — Choose a budget and up to two priorities, such as storage, battery life, performance, or display quality.
+- **Ranked recommendations** — Browse matching products, prices, specifications, and priority-fit scores.
+- **Focused, single-page selection** — Make choices in a compact panel, then move directly to the results.
+
+How it works
+
+1. Select a device category.
+2. Choose a budget range and optional priorities.
+3. MrPhone filters the catalog by price and ranks the remaining products against the selected priorities.
+4. Review the recommendations and their specifications.
 
 ## Built with
 
-HTML, CSS, JavaScript, and Three.js.
+- HTML and CSS
+- JavaScript ES modules
+- Three.js for the 3D showroom
+
+Project structure
+
+```text
+MrPhone/
+├── index.html       # Device selection and budget panel
+├── style.css        # Layout, responsive styling, and visual effects
+├── loader.js        # Intro loading animation
+├── home.js          # Three.js showroom and selection flow
+├── data.js          # Device catalog, budgets, and recommendation traits
+├── results.html     # Recommendation results page
+├── results.js       # Filtering, ranking, and product cards
+├── img/             # Logo and image assets
+└── video/           # Video assets
+```
 
 ## Run locally
 
-Open the project folder in Visual Studio Code and launch `index.html` with the Live Server extension. The project loads Three.js and web fonts from online CDNs, so an internet connection is required.
+Because the project uses JavaScript modules, open it through a local web server rather than directly as a file. In Visual Studio Code, open the project folder and use the **Live Server** extension to launch `index.html`.
+
+Three.js and web fonts load from online CDNs, so an internet connection is needed.
 
 ## Product data
 
-The current catalog is a curated set of Malaysian-market devices. Prices and availability may change; check the linked manufacturer sources in `data.js` before making a purchase.
+The catalog currently contains a curated selection of Malaysian-market devices. Product prices and availability can change. Each item in `data.js` includes a source link; check the manufacturer or retailer listing for the latest details.
+
+Recommendation fit scores are comparative guides based on the catalog data. They are intended to help users explore options, not replace checking the full product specifications.
