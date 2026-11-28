@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MrPhone · The Suggestion Picks</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Gravitas+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Gravitas+One&display=swap" rel="stylesheet">
+  <script src="data.js" defer></script>
+  <script src="results.js" defer></script>
+</head>
+
+<body class="pageResults">
+<!-- here is for header part start-->
+  <header id="headArea">
+    <div id="title">
+      <img src="img/iconMrPhone.png" alt="Icon MrPhone" id="iconMrPhone">
+      <div id="textArea">
+        <h1>MrPhone</h1>
+        <div><h2>Better <span>Cost</span>,</h2></div>
+        <div><h2>Better <span>Performance </span>!</h2></div>
+      </div>
+    </div>
+    <ol class="steps" aria-label="Progress">
+      <li data-step="1"><span>1</span><p>Chooose The Device</p></li>
+      <li data-step="2"><span>2</span><p>Select Your Requirement</p></li>
+      <li data-step="3" class="is-active"><span>3</span><p>Show The Suggestion Picks</p></li>
+    </ol>
+  </header>
+<!-- here is result part start -->
+  <main class="results">
+    <section class="rIntro">
+      <p class="panelKicker" id="rKicker"></p>
+      <h1 id="rTitle"></h1>
+      <p class="rSummary" id="rSummary"></p>
+      <a class="btnPrimary" href="index.html">Start over</a>
+      <p class="rNote">Models and specifications are compiled from official sources. Malaysia prices and availability can change; please confirm with the seller.</p>
+    </section>
+<!-- here is result card part start -->
+    <section class="rCards" id="cards" aria-live="polite"></section>
+  </main>
+
+  <div id="veil"></div>
+</body>
+</html>

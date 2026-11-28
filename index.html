@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MrPhone</title>
+        <link rel="icon"  type="image/png" href="img/iconMrPhone.png">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Gravitas+One&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Gravitas+One&display=swap" rel="stylesheet">
+        <script src="data.js" defer></script>
+        <script src="loader.js" defer></script>
+        <script type="importmap" defer>
+            {
+                "imports": {
+                    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+                }
+            }
+        </script>
+        <script type="module" src="home.js" defer></script>
+
+    </head>
+    <body>
+<!-- here is for loading screen part start -->
+        <div id="loader" role="status" aria-live="polite">
+            <div class="ldHalf ldTop"></div>
+            <div class="ldHalf ldBottom"></div>
+            <div class="ldCenter">
+                <svg class="ldIcons" viewBox="0 0 240 80" aria-hidden="true">                        
+                    <path pathLength="1" d="M21 8H37A7 7 0 0 1 44 15V63A7 7 0 0 1 37 70H21A7 7 0 0 1 14 63V15A7 7 0 0 1 21 8Z"/>
+                    <path pathLength="1" d="M82 12H118A6 6 0 0 1 124 18V62A6 6 0 0 1 118 68H82A6 6 0 0 1 76 62V18A6 6 0 0 1 82 12Z"/>
+                    <path pathLength="1" d="M158 18H206A4 4 0 0 1 210 22V54H154V22A4 4 0 0 1 158 18ZM146 62H218"/>
+                </svg>
+                <p id="ldText">Warming up the showroom</p>
+                <div class="ldBar"><div id="ldFill"></div></div>
+                <p id="ldPercent">000%</p>
+            </div>
+        </div>
+<!-- here is for header part start -->
+        <header id="headArea">
+            <div id="title">
+                <img src="img/iconMrPhone.png" alt="Icon MrPhone" id="iconMrPhone">
+                <div id="textArea">
+                    <h1>MrPhone</h1>
+                    <div><h2>Better <span>Cost</span>,</h2></div>
+                    <div><h2>Better <span>Performance </span>!</h2></div>
+                </div>
+            </div>
+            <ol class="steps" aria-label="Progress">
+                <li data-step="1" class="is-active"><span>1</span><p>Chooose The Device</p></li>
+                <li data-step="2"><span>2</span><p>Select Your Requirement</p></li>
+                <li data-step="3"><span>3</span><p>Show The Suggestion Picks</p></li>
+            </ol>
+        </header>
+<!-- here is for content part start -->
+        <main>
+            <section id="home">
+                <div id="intro">
+                    <h2>Choose the device that you want to ask.</h2>
+                    <p id="hint"><i></i><span>Hover over a device, click one to start</span></p>
+                </div>
+                <canvas id="stage"></canvas>
+                <div id="labels">
+                    <button class="label" data-id="phone"  type="button"><b>Phone</b><small>Pocket-sized</small></button>
+                    <button class="label" data-id="tablet" type="button"><b>Tablet</b><small>Big and light</small></button>
+                    <button class="label" data-id="laptop" type="button"><b>Laptop</b><small>Full power</small></button>
+                </div>
+            </section>
+<!-- here is for panel part start-->
+            <aside id="panel" aria-hidden="true">
+                <p class="panelKicker" id="panelKicker">STEP 2</p>
+                <h2 id="panelTitle">What is your budget?</h2>
+                <p class="panelBudget">Pick a budget range first.</p>
+                <div id="budgetList" class="budgetList" role="group" aria-label="Budget range"></div>
+                <p class="panelTitle">Anything you care about most? <small>(optional, up to 2)</small></p>
+                <div id="needList" class="needList" role="group" aria-label="Priorities"></div>
+                <button id="goBtn" class="btnPrimary" type="button" disabled>See my picks →</button>
+                <button id="backBtn" class="btnGhost" type="button">← Choose another device</button>
+            </aside>
+<!-- here is for transition veil part start -->
+            <div id="veil"></div>
+        </main>
+    </body>
+</html>
